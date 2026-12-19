@@ -43,15 +43,12 @@ A RESTful Backend API for managing a car rental system, built with Java and Spri
 - Get rental by ID
 - Get all rentals
 - Delete a rental
-- Calculate rental cost automatically
-- Update car availability when a rental is created
 
 ### 5. Payment Management
 - Create a payment record
 - Get payment by ID
 - Get all payments
 - Delete a payment record
-- Link each payment to its rental
 
 ## Project Structure
 
